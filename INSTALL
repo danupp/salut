@@ -1,0 +1,11 @@
+To build the binary simply type
+
+make
+
+Optionally type
+
+make install
+
+as root to move binary and documentation to /usr/local/bin and /usr/local/share/doc/salut.
+
+
